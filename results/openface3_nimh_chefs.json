@@ -1,0 +1,33 @@
+{
+ "model": "openface3",
+ "dataset": "nimh_chefs",
+ "mode": "classification",
+ "n_scored": 533,
+ "no_face": 0,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "classification": {
+  "n": 533,
+  "accuracy": 0.4803001876172608,
+  "balanced_accuracy": 0.48071692883013634,
+  "macro_f1": 0.5815476296951382,
+  "classes_present": [
+   "neutral",
+   "happy",
+   "sad",
+   "fear",
+   "anger"
+  ],
+  "macro_f1_present": 0.3634672685594614
+ }
+}

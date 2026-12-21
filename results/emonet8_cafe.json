@@ -1,0 +1,35 @@
+{
+ "model": "emonet8",
+ "dataset": "cafe",
+ "mode": "classification",
+ "n_scored": 1192,
+ "no_face": 0,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "classification": {
+  "n": 1192,
+  "accuracy": 0.6342281879194631,
+  "balanced_accuracy": 0.6415478895477412,
+  "macro_f1": 0.6219807821333357,
+  "classes_present": [
+   "neutral",
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.5442331843666688
+ }
+}

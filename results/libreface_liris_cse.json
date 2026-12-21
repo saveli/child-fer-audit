@@ -1,0 +1,49 @@
+{
+ "model": "libreface",
+ "dataset": "liris_cse",
+ "mode": "classification",
+ "n_scored": 568,
+ "no_face": 1,
+ "skipped": 6,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": true,
+ "classification": {
+  "n": 568,
+  "accuracy": 0.3028169014084507,
+  "balanced_accuracy": 0.1520043054594291,
+  "macro_f1": 0.15983667332250465,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.13700286284786115
+ },
+ "clip_level": {
+  "n": 190,
+  "accuracy": 0.3,
+  "balanced_accuracy": 0.1478955007256894,
+  "macro_f1": 0.14862824062421345,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.1273956348207544
+ }
+}

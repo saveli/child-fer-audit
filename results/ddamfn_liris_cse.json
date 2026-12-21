@@ -1,0 +1,49 @@
+{
+ "model": "ddamfn",
+ "dataset": "liris_cse",
+ "mode": "classification",
+ "n_scored": 569,
+ "no_face": 0,
+ "skipped": 6,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "classification": {
+  "n": 569,
+  "accuracy": 0.4112478031634446,
+  "balanced_accuracy": 0.2508813585235993,
+  "macro_f1": 0.3019752504944761,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.22648143787085706
+ },
+ "clip_level": {
+  "n": 190,
+  "accuracy": 0.42105263157894735,
+  "balanced_accuracy": 0.2460351475315691,
+  "macro_f1": 0.2868648822215728,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.2151486616661796
+ }
+}

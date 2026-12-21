@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "child-fer-audit: harness, per-sample predictions, participant keys, split definitions and analysis code"
+type: software
+license: MIT
+repository-code: "https://github.com/saveli/child-fer-audit"
+authors:
+  - family-names: Hallmen
+    given-names: Tobias
+    affiliation: "Chair for Human-Centered Artificial Intelligence, University of Augsburg"
+  - family-names: Kampa
+    given-names: Robin-Nico
+    affiliation: "Institute for Distributed Intelligent Systems, University of the Bundeswehr Munich"
+  - family-names: André
+    given-names: Elisabeth
+    affiliation: "Chair for Human-Centered Artificial Intelligence, University of Augsburg"
+preferred-citation:
+  type: conference-paper
+  title: "Whose Face Is It Anyway? A Multi-Model Audit of Facial Affect Recognition on Children, and Why the Gap Is the Head, Not the Features"
+  authors:
+    - family-names: Hallmen
+      given-names: Tobias
+    - family-names: Kampa
+      given-names: Robin-Nico
+    - family-names: André
+      given-names: Elisabeth
+  collection-title: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  year: 2027
+  identifiers:
+    - type: other
+      value: "arXiv:2610.08279"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2610.08279"

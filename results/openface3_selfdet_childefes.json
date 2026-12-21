@@ -1,0 +1,36 @@
+{
+ "model": "openface3_selfdet",
+ "dataset": "childefes",
+ "mode": "classification",
+ "n_scored": 158,
+ "no_face": 0,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": true,
+ "classification": {
+  "n": 158,
+  "accuracy": 0.7025316455696202,
+  "balanced_accuracy": 0.6920055821371611,
+  "macro_f1": 0.6537691224086191,
+  "classes_present": [
+   "neutral",
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger",
+   "contempt"
+  ],
+  "macro_f1_present": 0.6537691224086191
+ }
+}

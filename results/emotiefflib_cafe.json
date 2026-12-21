@@ -1,0 +1,35 @@
+{
+ "model": "emotiefflib",
+ "dataset": "cafe",
+ "mode": "classification",
+ "n_scored": 1192,
+ "no_face": 0,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "classification": {
+  "n": 1192,
+  "accuracy": 0.636744966442953,
+  "balanced_accuracy": 0.6600968627882668,
+  "macro_f1": 0.633378433410468,
+  "classes_present": [
+   "neutral",
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.633378433410468
+ }
+}

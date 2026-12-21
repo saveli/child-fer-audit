@@ -1,0 +1,59 @@
+{
+ "B": 5000,
+ "seed": 0,
+ "method": "cluster bootstrap over children, baseline recomputed per resample",
+ "models": {
+  "emonet8": {
+   "n_clips": 190,
+   "n_children": 12,
+   "clip_acc": 0.4473684210526316,
+   "baseline_happy": 0.34210526315789475,
+   "diff": 0.10526315789473684,
+   "ci95": [
+    -0.005780346820809248,
+    0.2197857142857142
+   ],
+   "excludes_zero": false,
+   "p_boot_le0": 0.0376
+  },
+  "emotiefflib": {
+   "n_clips": 190,
+   "n_children": 12,
+   "clip_acc": 0.45789473684210524,
+   "baseline_happy": 0.34210526315789475,
+   "diff": 0.1157894736842105,
+   "ci95": [
+    -0.029248416900238758,
+    0.24742398208893054
+   ],
+   "excludes_zero": false,
+   "p_boot_le0": 0.0564
+  },
+  "ddamfn": {
+   "n_clips": 190,
+   "n_children": 12,
+   "clip_acc": 0.42105263157894735,
+   "baseline_happy": 0.34210526315789475,
+   "diff": 0.0789473684210526,
+   "ci95": [
+    -0.06832543314808762,
+    0.22099592904914217
+   ],
+   "excludes_zero": false,
+   "p_boot_le0": 0.1526
+  },
+  "openface3": {
+   "n_clips": 190,
+   "n_children": 12,
+   "clip_acc": 0.3526315789473684,
+   "baseline_happy": 0.34210526315789475,
+   "diff": 0.010526315789473661,
+   "ci95": [
+    -0.15819209039548024,
+    0.17487033435213475
+   ],
+   "excludes_zero": false,
+   "p_boot_le0": 0.4768
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "libreface",
+ "set": "affectnet_val",
+ "cleaned": false,
+ "n_scored": 3976,
+ "no_face": 24,
+ "accuracy8": 0.4363682092555332,
+ "balanced8": 0.4361360984058611,
+ "macro_f1_8": 0.36514204307281706,
+ "accuracy7_no_contempt": 0.49841999425452455,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "note": "recomputed from the 5 chunked runs released in predictions/libreface_affectnet_val.csv.gz"
+}

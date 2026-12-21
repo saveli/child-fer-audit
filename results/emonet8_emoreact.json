@@ -1,0 +1,33 @@
+{
+ "model": "emonet8",
+ "dataset": "emoreact",
+ "mode": "valence",
+ "n_scored": 7700,
+ "no_face": 14,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "valence": {
+  "frames": 7700,
+  "per_frame": {
+   "CCC": 0.32846337435114625,
+   "PCC": 0.3324395382796388,
+   "RMSE": 0.4925464391708374
+  },
+  "clips": 1102,
+  "per_clip": {
+   "CCC": 0.390318034714839,
+   "PCC": 0.41435777297283366,
+   "RMSE": 0.4307636618614197
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "model": "emotiefflib",
+ "dataset": "liris_cse",
+ "mode": "classification",
+ "n_scored": 569,
+ "no_face": 0,
+ "skipped": 6,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "classification": {
+  "n": 569,
+  "accuracy": 0.44991212653778556,
+  "balanced_accuracy": 0.3059627129028913,
+  "macro_f1": 0.35135799629201364,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.2635184972190102
+ },
+ "clip_level": {
+  "n": 190,
+  "accuracy": 0.45789473684210524,
+  "balanced_accuracy": 0.2852199994034737,
+  "macro_f1": 0.3229918500675607,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.24224388755067053
+ }
+}

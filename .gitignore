@@ -1,0 +1,30 @@
+# local configuration and data (never commit)
+config.yaml
+configs/local.yaml
+.env
+outputs/
+external/
+data/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.task
+*.pkl
+*.xlsx
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/

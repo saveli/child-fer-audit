@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "childaffect"
+version = "1.0.0"
+description = "Multi-model audit of facial affect recognition on children (WACV 2027): harness, keys, analysis"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"   # tested with CPython 3.13.13
+authors = [
+    { name = "Tobias Hallmen" },
+    { name = "Robin-Nico Kampa" },
+    { name = "Elisabeth André" },
+]
+# Base install = CPU only: dataset loaders, key computation and join_local.py. The analysis
+# scripts additionally import torch (the CPU wheel suffices; or install the `models` extra).
+# Versions are the ones used for the paper.
+dependencies = [
+    "numpy==2.4.6",
+    "pandas==3.0.3",
+    "openpyxl==3.1.5",
+    "pyyaml==6.0.3",
+    "scikit-learn==1.9.0",
+    "scipy==1.17.1",
+    "matplotlib==3.10.9",
+    "pillow==12.2.0",
+    "tqdm==4.68.1",
+]
+
+[project.optional-dependencies]
+# Everything needed to RUN the five models (GPU recommended). The paper used the CUDA 13.0
+# torch wheel; see README for the cuDNN note.
+models = [
+    "torch==2.12.0",
+    "torchvision==0.27.0",
+    "timm==1.0.27",
+    "opencv-python==4.13.0.92",
+    "face-alignment==1.5.0",
+    "scikit-image==0.26.0",
+    "imagecodecs==2026.6.6",
+    "emotiefflib==1.1.1",
+    "libreface==0.2.0",
+    "mediapipe==0.10.35",
+    "openface-test==0.1.26",
+    "huggingface-hub==1.18.0",
+    "gdown==6.1.0",
+    # only needed to recompute RetinaFace detections; the paper's detections were computed
+    # once and cached, and the package was not installed in the final environment, so this
+    # pin is the current release, not a verified paper version.
+    "retina-face==0.0.19",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100

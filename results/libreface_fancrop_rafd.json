@@ -1,0 +1,36 @@
+{
+ "model": "libreface_fancrop",
+ "dataset": "rafd",
+ "mode": "classification",
+ "n_scored": 80,
+ "no_face": 0,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": true,
+ "classification": {
+  "n": 80,
+  "accuracy": 0.6,
+  "balanced_accuracy": 0.6,
+  "macro_f1": 0.5176542207792207,
+  "classes_present": [
+   "neutral",
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger",
+   "contempt"
+  ],
+  "macro_f1_present": 0.5176542207792209
+ }
+}

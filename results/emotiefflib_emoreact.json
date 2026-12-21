@@ -1,0 +1,33 @@
+{
+ "model": "emotiefflib",
+ "dataset": "emoreact",
+ "mode": "valence",
+ "n_scored": 7700,
+ "no_face": 14,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "valence": {
+  "frames": 7700,
+  "per_frame": {
+   "CCC": 0.30279563046400065,
+   "PCC": 0.30811838682649634,
+   "RMSE": 0.5047228336334229
+  },
+  "clips": 1102,
+  "per_clip": {
+   "CCC": 0.3487809996989514,
+   "PCC": 0.3673220261404189,
+   "RMSE": 0.4548204243183136
+  }
+ }
+}

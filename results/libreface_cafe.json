@@ -1,0 +1,35 @@
+{
+ "model": "libreface",
+ "dataset": "cafe",
+ "mode": "classification",
+ "n_scored": 1192,
+ "no_face": 0,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": true,
+ "classification": {
+  "n": 1192,
+  "accuracy": 0.5746644295302014,
+  "balanced_accuracy": 0.5718592209409435,
+  "macro_f1": 0.4985724373877281,
+  "classes_present": [
+   "neutral",
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.4985724373877281
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "model": "libreface_fancrop",
+ "dataset": "nimh_chefs",
+ "mode": "classification",
+ "n_scored": 392,
+ "no_face": 141,
+ "skipped": 0,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": true,
+ "classification": {
+  "n": 392,
+  "accuracy": 0.6887755102040817,
+  "balanced_accuracy": 0.6538420717331938,
+  "macro_f1": 0.6611270843443995,
+  "classes_present": [
+   "neutral",
+   "happy",
+   "sad",
+   "fear",
+   "anger"
+  ],
+  "macro_f1_present": 0.5509392369536662
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "model": "emonet8",
+ "dataset": "liris_cse",
+ "mode": "classification",
+ "n_scored": 569,
+ "no_face": 0,
+ "skipped": 6,
+ "model_scored_classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "self_detect": false,
+ "classification": {
+  "n": 569,
+  "accuracy": 0.44112478031634444,
+  "balanced_accuracy": 0.276364758432917,
+  "macro_f1": 0.33021002216328027,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.24765751662246022
+ },
+ "clip_level": {
+  "n": 190,
+  "accuracy": 0.4473684210526316,
+  "balanced_accuracy": 0.27001029766156637,
+  "macro_f1": 0.3174657688644888,
+  "classes_present": [
+   "happy",
+   "sad",
+   "surprise",
+   "fear",
+   "disgust",
+   "anger"
+  ],
+  "macro_f1_present": 0.23809932664836658
+ }
+}

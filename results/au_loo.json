@@ -1,0 +1,134 @@
+{
+ "n_samples": 1192,
+ "classes": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "results": {
+  "LibreFace|au_26|base (pooled 5, published)": {
+   "rho": 0.5044081026158104,
+   "p": 6.190125892731179e-78,
+   "n": 1192
+  },
+  "LibreFace|au_26|LOO (4 models, no source)": {
+   "rho": 0.5050892223111373,
+   "p": 3.5702491243024337e-78,
+   "n": 1192
+  },
+  "LibreFace|au_26|LOO + partial mouth": {
+   "rho": 0.4525065088820884,
+   "p": 3.182659492651894e-61,
+   "n": 1192
+  },
+  "LibreFace|au_26|LOO + partial true class": {
+   "rho": 0.4837129810139789,
+   "p": 6.335174391598035e-71,
+   "n": 1192
+  },
+  "LibreFace|au_26|LOO + partial mouth+class": {
+   "rho": 0.20641313956643137,
+   "p": 6.171179176733677e-13,
+   "n": 1192
+  },
+  "LibreFace|au_25|base (pooled 5, published)": {
+   "rho": 0.20727866633225803,
+   "p": 4.919893355344186e-13,
+   "n": 1192
+  },
+  "LibreFace|au_25|LOO (4 models, no source)": {
+   "rho": 0.21739610669626092,
+   "p": 3.230305978142522e-14,
+   "n": 1192
+  },
+  "LibreFace|au_25|LOO + partial mouth": {
+   "rho": 0.14678977625289466,
+   "p": 3.57595167886832e-07,
+   "n": 1192
+  },
+  "LibreFace|au_25|LOO + partial true class": {
+   "rho": 0.3260861211619811,
+   "p": 6.2737976259954e-31,
+   "n": 1192
+  },
+  "LibreFace|au_25|LOO + partial mouth+class": {
+   "rho": 0.09433314965866128,
+   "p": 0.0011112116197349834,
+   "n": 1192
+  },
+  "OpenFace3|au_26|base (pooled 5, published)": {
+   "rho": 0.4912505134403378,
+   "p": 2.0142598769068846e-73,
+   "n": 1192
+  },
+  "OpenFace3|au_26|LOO (4 models, no source)": {
+   "rho": 0.47364547214853997,
+   "p": 1.1011353220415116e-67,
+   "n": 1192
+  },
+  "OpenFace3|au_26|LOO + partial mouth": {
+   "rho": 0.4434759897687797,
+   "p": 1.3407394402914883e-58,
+   "n": 1192
+  },
+  "OpenFace3|au_26|LOO + partial true class": {
+   "rho": 0.43040439452883417,
+   "p": 6.148409547092858e-55,
+   "n": 1192
+  },
+  "OpenFace3|au_26|LOO + partial mouth+class": {
+   "rho": 0.2748613100377797,
+   "p": 4.18411382543151e-22,
+   "n": 1192
+  },
+  "OpenFace3|au_25|base (pooled 5, published)": {
+   "rho": 0.26226312808045754,
+   "p": 3.358247737273293e-20,
+   "n": 1192
+  },
+  "OpenFace3|au_25|LOO (4 models, no source)": {
+   "rho": 0.19301228862386208,
+   "p": 1.8158532799089062e-11,
+   "n": 1192
+  },
+  "OpenFace3|au_25|LOO + partial mouth": {
+   "rho": 0.1356971179224868,
+   "p": 2.5782866941589556e-06,
+   "n": 1192
+  },
+  "OpenFace3|au_25|LOO + partial true class": {
+   "rho": 0.3417987648932878,
+   "p": 5.308976839931543e-34,
+   "n": 1192
+  },
+  "OpenFace3|au_25|LOO + partial mouth+class": {
+   "rho": 0.12066121588971492,
+   "p": 2.956789563174017e-05,
+   "n": 1192
+  },
+  "LibreFace|au_26|within_open": {
+   "rho": 0.29271756605572236,
+   "p": 5.606280341165813e-11,
+   "n": 482
+  },
+  "LibreFace|au_26|within_closed": {
+   "rho": 0.472189003301699,
+   "p": 1.0399614340685244e-40,
+   "n": 710
+  },
+  "OpenFace3|au_26|within_open": {
+   "rho": 0.396970269952437,
+   "p": 1.2129916040367753e-19,
+   "n": 482
+  },
+  "OpenFace3|au_26|within_closed": {
+   "rho": 0.45406423005896646,
+   "p": 2.0894341575848684e-37,
+   "n": 710
+  }
+ }
+}
